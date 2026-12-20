@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/future-scope-banner.svg" alt="Future Scope" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="Future Scope" width="100%" />
 </p>
 
 # Future•Scope
