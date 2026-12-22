@@ -16,9 +16,9 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "@playwright/test": "1.61.0",
+    "@playwright/test": "1.66.1",
     "vitest": "4.1.9",
-    "wrangler": "4.102.0"
+    "wrangler": "4.176.0"
   },
   "engines": {
     "node": ">=24"
